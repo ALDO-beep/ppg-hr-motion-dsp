@@ -1,0 +1,49 @@
+# Local notebooks and Python environments
+testinng_underst*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv*/
+venv*/
+env/
+ENV/
+.virtualenv/
+.python-version
+
+# Raw PhysioNet / WFDB data
+data/
+physionet.org/
+*.dat
+*.hea
+*.atr
+*.qrs
+*.ann
+*.edf
+
+# Only publish figures generated for the release
+/outputs/*
+!/outputs/day1_walk_vs_run.png
+!/outputs/day5_s3_run_before_after.png
+!/outputs/heart_rate_error_summary.png
+/src/outputs/
+
+# Local configuration and credentials
+.env
+.env.*
+.envrc
+.aws/
+.agents/
+.codex/
+.ssh/
+.netrc
+.npmrc
+.git-credentials
+*credentials*.json
+*secrets*.json
+*secrets*.yml
+*secrets*.yaml
+*token*.txt
+*.pem
+*.key
+*.p12
+*.pfx
